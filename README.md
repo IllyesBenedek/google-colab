@@ -1,19 +1,13 @@
-This directory includes a few sample datasets to get you started.
+l# 101 Gyakorlat Python Alapokhoz
 
-*   `california_housing_data*.csv` is California housing data from the 1990 US
-    Census; more information is available at:
-    https://docs.google.com/document/d/e/2PACX-1vRhYtsvc5eOR2FWNCwaBiKL6suIOrxJig8LcSBbmCbyYsayia_DvPOOBlXZ4CAlQ5nlDD8kTaIDRwrN/pub
+## Indoklás
+A 101 Gyakorlat önellenőrző eszközként szolgál a Python alapjainak tanulásához, beleértve az adattípusokat, operátorokat és felhasználó által definiált függvények írását. Vannak gyakorlatok gyűjtemények gyakorlásához is, mint például listák, szótárak és halmazok.
 
-*   `mnist_*.csv` is a small sample of the
-    [MNIST database](https://en.wikipedia.org/wiki/MNIST_database), which is
-    described at: http://yann.lecun.com/exdb/mnist/
+## A 101 Gyakorlat használata online (nincs beállítás/telepítés, mert hosztolva van)
+1. Látogass el a https://colab.research.google.com/github/ryanorsinger/101-exercises/blob/main/101-exercises.ipynb címre
+2. Mentsd el a munkádat a Google Drive-ba a Fájl menüben a "Másolat mentése Drive-ba" lehetőség kiválasztásával
 
-*   `anscombe.json` contains a copy of
-    [Anscombe's quartet](https://en.wikipedia.org/wiki/Anscombe%27s_quartet); it
-    was originally described in
-
-    Anscombe, F. J. (1973). 'Graphs in Statistical Analysis'. American
-    Statistician. 27 (1): 17-21. JSTOR 2682899.
-
-    and our copy was prepared by the
-    [vega_datasets library](https://github.com/altair-viz/vega_datasets/blob/4f67bdaad10f45e3549984e17e1b3088c731503d/vega_datasets/_data/anscombe.json).
+## A 101 Gyakorlat használata helyileg (gyorsabban fog futni és hamarabb betölt)
+- Töltsd le a repository .zip fájlját, vagy végezd el a `git clone git@github.com:ryanorsinger/101-exercises.git` parancsot
+- A `101-exercises.ipynb` az interaktív Jupyter notebook. Ha segítségre van szükséged a Jupyter telepítéséhez, látogass el a https://jupyter-notebook-beginner-guide.readthedocs.io/en/latest/ oldalra
+- A `101-exercises.py` egy Python szkript, amely ugyanazokat az utasításokat és ellenőrzéseket tartalmazza (ha esetleg jobban szereted a .py szkripteket)
